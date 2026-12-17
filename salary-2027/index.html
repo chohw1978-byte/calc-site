@@ -5,8 +5,19 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>2027 월급 공제 변화 계산기 | 4대보험 얼마나 더 빠질까 - 계산집</title>
 <meta name="description" content="2027년 국민연금 5%, 장기요양 13.90%, 고용보험 인상안을 반영해 내 월급에서 4대보험이 매달 얼마나 더 빠지는지 2026년과 비교해 계산합니다.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#b8f5d0">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="계산집">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="2027 월급 공제 변화 계산기 | 4대보험 얼마나 더 빠질까 - 계산집">
+<meta property="og:description" content="2027년 국민연금 5%, 장기요양 13.90%, 고용보험 인상안을 반영해 내 월급에서 4대보험이 매달 얼마나 더 빠지는지 2026년과 비교해 계산합니다.">
+<meta property="og:url" content="https://calc-jip.com/salary-2027/">
+<meta property="og:image" content="https://calc-jip.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://calc-jip.com/salary-2027/">
-<meta name="claude:search" content="2026년과 2027년 월급에서 빠지는 4대보험 공제액을 나란히 비교하는 계산기입니다. 월급과 인상률을 넣으면 국민연금, 건강보험, 장기요양, 고용보험이 각각 얼마나 달라지는지 막대와 표로 보여줍니다. 흑백 바탕에 민트색 결과 영역이 있는 단순한 화면입니다. 4대보험 계산기, 실수령액 비교기라고도 부릅니다.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -136,7 +147,8 @@ footer a{color:inherit}
 </div></section>
 
 <footer><div class="wrap">
-  <a href="../">← 다른 계산기 보기</a><br><br>
+  <nav style="margin-bottom:8px"><a href="/">계산기 목록</a> · <a href="/about/">사이트 소개</a> · <a href="/privacy/">개인정보처리방침</a> · <a href="/contact/">문의</a></nav>
+  
   2026년 12월 17일까지 발표된 내용 기준이에요. 실제 공제액은 회사의 신고 보수월액, 원 단위 절사 방식, 7월 기준소득월액 조정에 따라 조금 다를 수 있어요. 참고용으로만 쓰세요.<br>
   출처: <a href="https://www.korea.kr/policy/civilView.do?newsId=156780681">보건복지부 2027년 건강보험료율 결정</a> · <a href="https://www.npsonair.kr/advantages/3923">국민연금공단 기준소득월액 상·하한액</a> · <a href="https://shiftee.io/ko/blog/article/2027-labor-law-amendments">2027년 최저임금·국민연금 요율</a> · <a href="https://studygov.kr/blog/20172-2027-4daebohum-yoyul-geunroja-budam/">2027 장기요양·고용보험 요율 정리</a>
 </div></footer>
@@ -206,6 +218,5 @@ $('minw').addEventListener('change',()=>{if(!$('minw').checked)$('pay').disabled
 run();
 }
 </script>
-<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>
